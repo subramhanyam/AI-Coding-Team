@@ -1,0 +1,7 @@
+ipykernel
+langchain
+langchain-openai
+dotenv
+pydantic
+langgraph
+langchain-core
